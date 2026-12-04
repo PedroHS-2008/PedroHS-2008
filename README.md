@@ -1,14 +1,16 @@
 # Hello, I'm Pedro Henrique.
+Thank you for viewing my profile! 😊
 
  **Developer Backend | JAVA, Spring Boot**
 
 
 I develop personal and professional projects in **Java**, **Python**, and **JavaScript**.
+###  ###
 
 
 ---
 
-## 🧠 What I do
+##  What I do
 
 -   Development of applications for Desktop and Android/iOS
 -   MCP, RAG, LLM's, agent orchestrator
@@ -58,16 +60,5 @@ I develop personal and professional projects in **Java**, **Python**, and **Java
 ![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![VSCODE](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
----
-
-##  GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PedroHS-2008&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHS-2008&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 
-### Thank you for viewing my profile! 😊 ###
